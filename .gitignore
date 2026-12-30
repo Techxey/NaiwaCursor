@@ -2,8 +2,9 @@
 /bin/
 /obj/
 /.work/
-/art/poses.pak
-/art/frog.ico
+/macOS/build/
+__pycache__/
+*.pyc
 /.vs/
 *.user
 *.settings
